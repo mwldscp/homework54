@@ -1,0 +1,9 @@
+.btn{
+    margin: 30px;
+    padding: 10px;
+    background: lightgrey;
+    border: 1px solid grey;
+    border-radius: 8px;
+    width: 150px;
+    cursor: pointer;
+}
